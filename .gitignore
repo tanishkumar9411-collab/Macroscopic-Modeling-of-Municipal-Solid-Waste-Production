@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL progress files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (Best practice: keep raw large files out of git)
+*.xlsx
+*.csv
+
+# IPython Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# macOS system files
+.DS_Store
